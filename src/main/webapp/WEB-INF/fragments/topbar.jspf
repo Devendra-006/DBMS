@@ -1,0 +1,9 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<div class="topbar">
+  <div><b>SMS (JDBC)</b></div>
+  <div>
+    <span style="opacity:.85;">User: <%=session.getAttribute("username")%> | Role: <%=session.getAttribute("role")%></span>
+    <a href="<%=request.getContextPath()%>/auth/logout">Logout</a>
+  </div>
+</div>
+
